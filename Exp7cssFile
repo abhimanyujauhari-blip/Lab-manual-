@@ -1,0 +1,29 @@
+.container {
+    border: 1px solid black;
+    padding: 6px;
+    height: 125px;
+}
+
+.header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 12px;
+}
+
+.website {
+    display: inline;
+    color: red;
+}
+
+a {
+    display: inline-block;
+    float: left;
+    padding: 6px;
+    margin: 5px 5px 5px 0;
+    background-color: lightblue;
+}
+
+.second {
+    clear: both;
+}
