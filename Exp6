@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy - Product Page</title>
+
+    <style>
+        /* Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Product Card */
+        .product {
+            width: 250px;
+            background-color: white;
+            margin: 30px auto;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            text-align: left;
+        }
+
+        /* Product Image */
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        /* Product Name */
+        h3 {
+            color: #222;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        /* Product Description */
+        p {
+            color: gray;
+            font-size: 13px;
+        }
+
+        /* Product Price */
+        .price {
+            color: black;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            font-size: 13px;
+        }
+
+        /* Button Styling */
+        button {
+            width: 100%;
+            background-color: #222;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        ShopEasy
+    </header>
+
+    <div class="product">
+
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
+             alt="Classic Cotton T-Shirt">
+
+        <h3>Classic Cotton T-Shirt</h3>
+
+        <p>
+            Soft, breathable cotton. Regular fit.
+            Available in multiple colors.
+        </p>
+
+        <span class="price">₹799</span>
+
+        <span class="old-price">₹1,499</span>
+
+        <button>Add to Cart</button>
+
+    </div>
+
+</body>
+</html>
+
+<p>Name- Abhimanyu Jauhari</p>
+<p>Admission No- 2026B15310250</p>
+<p>Section- Aiml 1</p>
+
+
+
